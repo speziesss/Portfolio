@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Portfolio</title>
+    </head>
+    
+    <body>
+<div style=margin:-8px;">
+        <h1>Portfolio landing page</h1>
+
+<hr>
+        <h2>Student profile</h2>
+<hr>
+</div>	
+        <div style="text-align:center;">
+        <img src="C:\Users\ComLab4\Desktop\WAGURI.png" alt="Waguri Kaoruko" width="10%">
+        <p><b>Name<br>Student number<br>Course Section</b></p>
+
+        </div>
+    </body>
+
+</html>
